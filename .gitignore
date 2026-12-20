@@ -1,0 +1,14 @@
+# 系统与临时文件
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+._*
+
+# Office 临时锁文件
+~$*
+*.tmp
+
+# 压缩包临时产物
+*.part
+*.crdownload
